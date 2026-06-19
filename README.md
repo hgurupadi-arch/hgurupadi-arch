@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there 👋, I'm Gurupadi.h
 
-<!--
-**hgurupadi-arch/hgurupadi-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Pursuing Master's(MCA) @BITM
 
-Here are some ideas to get you started:
+💻 Web Developer passionate about building dynamic and responsive web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Skills:
+- HTML, CSS, JavaScript
+- PHP & MySQL
+- DBMS
+- Git & GitHub
+
+🚀 Projects:
+- Online College Fee Payment System
+- Weather Application using API
+- ECG Analysis Project
+
+📚 Currently Learning:
+- Full Stack Development
+- Advanced PHP
+- Database Optimization
+
+📫 Connect with me through GitHub and collaborate on exciting projects!
